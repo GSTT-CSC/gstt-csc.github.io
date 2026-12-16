@@ -1,9 +1,9 @@
 ---
 layout: blogpost
-title: "CSC Attends an Agentic AI Event hosted by Newton's Tree"
+title: "CSC Attends Newton's Tree Agentic AI Event"
 tag-line: "Reflections on Newton’s Tree’s Agentic AI in Healthcare event"
-date: "14 December 2026"
-read-time-mins: "3 mins"
+date: "16 December 2026"
+read-time-mins: "2 mins"
 image: /assets/img/blog/agentic-ai-in-healthcare.jpeg
 author: "Kathan Sonar"
 author-image: /assets/img/team/KathanS.jpg
